@@ -104,7 +104,7 @@
   footer .privacy{margin:.6em auto 0;max-width:34em}
   footer{padding-bottom:96px}
   /* 示範用：故意冇反應嘅 WhatsApp 掣 */
-  .wa-dead{position:fixed;right:20px;bottom:20px;z-index:30;width:auto;padding:13px 22px;background:#25d366;color:#0b2b18;box-shadow:0 6px 20px rgba(0,0,0,.28)}
+  .wa-dead{font-weight:700;border-radius:999px;line-height:1.5;cursor:pointer;user-select:none;-webkit-user-select:none;position:fixed;right:20px;bottom:20px;z-index:30;width:auto;padding:13px 22px;background:#25d366;color:#0b2b18;box-shadow:0 6px 20px rgba(0,0,0,.28)}
   .wa-dead:hover{background:#25d366}
 
   /* ---------- 手機版 ---------- */
@@ -263,8 +263,8 @@
   <p class="privacy">呢個示範網站用咗 Microsoft Clarity，會記錄你點樣碌、點樣撳、個滑鼠點樣郁，用嚟測試同示範呢個工具。詳情睇 <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft 私隱聲明</a>。</p>
 </footer>
 
-<!-- 示範用：呢個掣故意冇接駁任何嘢（W25-15 片用） -->
-<button type="button" class="wa-dead">WhatsApp 我哋</button>
+<!-- 示範用：呢個掣係一條漏咗網址嘅連結，故意撳極冇反應（W25-15 片用） -->
+<a class="wa-dead">WhatsApp 我哋</a>
 
 <!-- 普通腳本：訂位表格（唔使等 Three.js） -->
 <script>
